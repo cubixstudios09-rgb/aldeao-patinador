@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aldeaopatinador",
+  "version": "${version}",
+  "name": "Aldeão Patinador",
+  "description": "Aldeões nascidos no gelo ou na neve aprendem a patinar.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.patinador.PatinadorMod"],
+    "client": ["com.patinador.client.PatinadorClient"]
+  },
+  "mixins": [
+    "aldeaopatinador.mixins.json",
+    { "config": "aldeaopatinador.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
